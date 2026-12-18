@@ -3,7 +3,7 @@
 
 package:
   name: r-officer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aa7111c91547dc51056c665c74e8e0ec213b8696ef8c5092b17905be42bb2e42
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
